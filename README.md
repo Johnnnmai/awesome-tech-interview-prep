@@ -42,7 +42,7 @@ Whether you are preparing for FAANG/MAANG interviews or targeting startups, this
 - [Tech Interview Handbook](https://www.techinterviewhandbook.org/) - Free, curated interview preparation materials for busy engineers. Covers resume, coding, system design, and behavioral rounds.
 - [interviewing.io Blog](https://interviewing.io/blog) - Data-driven insights on tech interviews from thousands of real mock sessions.
 - [Hiring Without Whiteboards](https://github.com/poteto/hiring-without-whiteboards) - Companies that don't use whiteboard/trick-question interviews.
-- [Valenx Interview Resources](https://valenx.org/books/aie?utm_source=github&utm_medium=readme&utm_content=awesome-tech-interview-prep_L45) - Free interview guides and frameworks across 14 tech roles, from an ex-Amazon AI/Robotics PM.
+- [Valenx Interview Resources](https://valenx.org/books/aie?utm_source=github&utm_medium=readme&utm_content=awesome-tech-interview-prep_L45) - Free interview guides and frameworks across 14 tech roles.
 
 **Compensation Data**
 
@@ -295,6 +295,7 @@ Whether you are preparing for FAANG/MAANG interviews or targeting startups, this
 | [IGotAnOffer](https://igotanoffer.com) | Video-based prep with coaches | Paid | PM & consulting |
 | [Prepfully](https://prepfully.com) | Mock interviews with real FAANG employees | Paid per session | All roles |
 | [Hello Interview](https://www.hellointerview.com/) | AI mock interviews with instant feedback | Free + paid | System design |
+| [Valenx Interview Skills](https://github.com/Johnnnmai/valenx-interview-skills) | Open-source AI agent Skills: mock interviews, RAG system design, STAR rewrite | Free | AI engineer, PM & TPM |
 
 ---
 
