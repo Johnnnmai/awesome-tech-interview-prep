@@ -1,5 +1,7 @@
 # Awesome Tech Interview Prep
 
+> 📥 **Free by email, no checkout:** [AI Engineer Interview Cheat Sheet (12 questions with model answers, 4-page PDF)](https://valenx.org/bonus?m=aie-cheatsheet&utm_source=github&utm_medium=readme&utm_campaign=vm1126&utm_content=awesome-tech-interview-prep). Instant download, one confirm email, unsubscribe anytime.
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
